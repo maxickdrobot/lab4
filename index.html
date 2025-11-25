@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>lab4</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaini+Purva&family=Kumar+One&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="container header__container">
+        <div class="logo header__logo">Note-music</div>
+
+        <nav class="nav">
+          <div class="header-search">
+            <label for="serch" class="header-search__icon"></label>
+            <input type="text" placeholder="Search" class="header-search__input" id="serch">
+          </div>
+          <div class="user-bar">
+            <div class="user-bar__username">Maxim Drobot
+              <ul class="navbar">
+                <li class="navbar__item"><a href="#">Profile</a></li>
+                <li class="navbar__item"><a href="#">Settings</a></li>
+                <li class="navbar__item"><a href="#">Exit</a></li>
+              </ul>
+            </div>
+            <img src="imgs/avatar.jpg" class="user-bar__avatar" />
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+          <div class="hero__info">
+            <p class="hero__label">Love the music?</p>
+            <h1 class="hero__title">You've come to the right place!</h1>
+            <a class="hero__btn" href="#">Join</a>
+          </div>
+        </div>
+      </section>
+      <section class="music-list">
+        <div class="container music-list__container">
+          <h2 class="music-list__title">Music list</h2>
+          <div class="executor-list">
+            <div class="executor">
+              <h3 class="executor__name">Imagen Dragons</h3>
+              <ul class="song-list">
+                <li class="song">
+                  <img class="song__previu" src="imgs/beliver.png" />
+                  <button class="song__play"></button>
+                  <div class="song__info">
+                    <h4 class="song__title">Beliver</h4>
+                    <p class="song__executor">Imagen Dragons</p>
+                  </div>
+                </li>
+                <li class="song">
+                  <img class="song__previu" src="imgs/thunder.png" />
+                  <button class="song__play"></button>
+                  <div class="song__info">
+                    <h4 class="song__title">Thunder</h4>
+                    <p class="song__executor">Imagen Dragons</p>
+                  </div>
+                </li>
+                <li class="song">
+                  <img class="song__previu" src="imgs/enemy.png" />
+                  <button class="song__play"></button>
+                  <div class="song__info">
+                    <h4 class="song__title">Enemy</h4>
+                    <p class="song__executor">Imagen Dragons</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="executor">
+              <h3 class="executor__name">Michael Jackson</h3>
+              <ul class="song-list">
+                <li class="song">
+                  <img class="song__previu" src="imgs/billie-jean.png" />
+                  <button class="song__play"></button>
+                  <div class="song__info">
+                    <h4 class="song__title">Billie Jean</h4>
+                    <p class="song__executor">Michael Jackson</p>
+                  </div>
+                </li>
+                <li class="song">
+                  <img class="song__previu" src="imgs/thriller.png" />
+                  <button class="song__play"></button>
+                  <div class="song__info">
+                    <h4 class="song__title">Thriller</h4>
+                    <p class="song__executor">Michael Jackson</p>
+                  </div>
+                </li>
+                <li class="song">
+                  <img class="song__previu" src="imgs/beat-it.png" />
+                  <button class="song__play"></button>
+                  <div class="song__info">
+                    <h4 class="song__title">Beat It</h4>
+                    <p class="song__executor">Michael Jackson</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer__container">
+        <p>Created in 2025, Drobot Maxim</p>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
